@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:36:16.006Z",
+  "updatedAt": "2026-11-29T17:55:05.668Z",
   "feeds": [
     {
       "key": "http://avrnetwork.com/events/month/{month}/?ical=1",
@@ -17,55 +17,55 @@
       "key": "https://calendar.google.com/calendar/ical/c_524efec355b321b914df03be204b6da8a7677b16e2d92d7a9761474f46c8f0d6%40group.calendar.google.com/public/basic.ics",
       "foundOn": "http://www.celticmusiccentre.com/events",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://calendar.google.com/calendar/ical/splitcrow.halifax%40gmail.com/public/basic.ics",
       "foundOn": "https://www.splitcrow.com/live-music-and-events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://durtynellys.ca/events/list/?outlook-ical=1",
       "foundOn": "https://durtynellys.ca/events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://durtynellys.ca/events/month/{month}/?ical=1",
       "foundOn": "https://durtynellys.ca/events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/events/?ical=1",
       "foundOn": "https://www.oldtriangle.com/events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/events/month/?ical=1",
       "foundOn": "https://www.oldtriangle.com/events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/events/month/?outlook-ical=1",
       "foundOn": "https://www.oldtriangle.com/events/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/events/month/{month}/?ical=1",
-      "foundOn": "https://oldtriangle.com/event/jordan-3/",
+      "foundOn": "https://oldtriangle.com/event/kyle-jordan-6/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://www.oldtriangle.com/events/month/{month}/?ical=1",
       "foundOn": "https://www.oldtriangle.com/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     }
   ],
   "jsonLdPages": [
@@ -73,13 +73,13 @@
       "key": "https://durtynellys.ca/events",
       "foundOn": "https://durtynellys.ca/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://durtynellys.ca/events/",
       "foundOn": "https://durtynellys.ca/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/event/dave-bradshaw-5/",
@@ -133,13 +133,25 @@
       "key": "https://oldtriangle.com/event/jordan-3/",
       "foundOn": "https://oldtriangle.com/",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/event/kyle-2/",
       "foundOn": "https://oldtriangle.com/",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-11-10"
+    },
+    {
+      "key": "https://oldtriangle.com/event/kyle-jordan-3/",
+      "foundOn": "https://oldtriangle.com/",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29"
+    },
+    {
+      "key": "https://oldtriangle.com/event/kyle-jordan-6/",
+      "foundOn": "https://oldtriangle.com/",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/event/mark-hippern-4/",
@@ -163,7 +175,7 @@
       "key": "https://oldtriangle.com/event/michael-haley-8/",
       "foundOn": "https://oldtriangle.com/",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/event/peter-f-2/",
@@ -175,7 +187,7 @@
       "key": "https://oldtriangle.com/event/peter-f-3/",
       "foundOn": "https://oldtriangle.com/",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "https://oldtriangle.com/event/putnam-family-4/",
@@ -235,7 +247,7 @@
       "key": "https://www.oldtriangle.com/events/",
       "foundOn": "https://www.oldtriangle.com/",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     }
   ],
   "eventbriteOrganizers": []
